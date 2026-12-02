@@ -1,0 +1,167 @@
+/* Colors used across the dashboard */
+:root {
+    --primary-color: #1b4965;
+    --background-color: #f3f6f8;
+    --card-background: #ffffff;
+    --text-color: #24313a;
+    --border-color: #d5dfe5;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+.skip-link {
+    position: absolute;
+    left: -1000px;
+    top: 8px;
+    padding: 8px;
+    color: var(--text-color);
+    background-color: white;
+}
+
+.skip-link:focus {
+    left: 8px;
+}
+
+/* Header and navigation */
+.site-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    color: white;
+    background-color: var(--primary-color);
+}
+
+.university-name {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.theme-button {
+    padding: 8px 12px;
+    color: var(--primary-color);
+    background-color: white;
+    border: 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 20px auto;
+}
+
+/* Welcome message */
+.welcome {
+    margin-bottom: 20px;
+    padding: 24px;
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+}
+
+.small-heading {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+h1, h2 {
+    color: var(--primary-color);
+}
+
+/* Dashboard cards */
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.dashboard-card {
+    padding: 18px;
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+}
+
+.dashboard-card a {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.dashboard-card:hover {
+    border-color: var(--primary-color);
+}
+
+a:focus-visible, button:focus-visible {
+    outline: 3px solid orange;
+    outline-offset: 3px;
+}
+
+footer {
+    padding: 14px;
+    text-align: center;
+    color: white;
+    background-color: var(--primary-color);
+}
+
+/* Dark theme colors */
+body.dark-theme {
+    --primary-color: #93c5fd;
+    --background-color: #18212b;
+    --card-background: #25313c;
+    --text-color: #f1f5f9;
+    --border-color: #465563;
+}
+
+body.dark-theme .site-header,
+body.dark-theme footer {
+    background-color: #12374f;
+}
+
+body.dark-theme .welcome {
+    background-color: var(--card-background);
+}
+
+body.dark-theme .theme-button {
+    color: #12374f;
+    background-color: #eaf3f8;
+}
+
+/* Use two columns on wider screens */
+@media (min-width: 700px) {
+    .site-header {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .dashboard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

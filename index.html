@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Smart Campus Dashboard for students.">
+    <title>Smart Campus Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <a class="university-name" href="#home">Northstar University</a>
+
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#clubs">Clubs</a>
+            <a href="#services">Services</a>
+        </nav>
+
+        <button
+            class="theme-button"
+            id="theme-toggle"
+            type="button"
+            aria-pressed="false">
+            Dark mode
+        </button>
+    </header>
+
+    <main id="main-content">
+        <section class="welcome" id="home" aria-labelledby="welcome-title">
+            <p class="small-heading">SMART CAMPUS</p>
+            <h1 id="welcome-title">Welcome to your campus dashboard</h1>
+            <p>Find campus news, events, clubs and student services in one place.</p>
+        </section>
+
+        <section class="dashboard" aria-label="Campus information">
+            <article class="dashboard-card" id="events">
+                <h2>Campus Events</h2>
+                <p><strong>Tech Fest</strong></p>
+                <p>Friday, 10:00 AM - Main Auditorium</p>
+                <a href="#events">View upcoming events</a>
+            </article>
+
+            <article class="dashboard-card" id="clubs">
+                <h2>Student Clubs</h2>
+                <p><strong>Coding Club</strong></p>
+                <p>Join a weekly coding session and meet other students.</p>
+                <a href="#clubs">Explore student clubs</a>
+            </article>
+
+            <article class="dashboard-card" id="announcements">
+                <h2>Announcements</h2>
+                <p><strong>Library hours</strong></p>
+                <p>The library will stay open until 9:00 PM this week.</p>
+                <a href="#announcements">Read announcements</a>
+            </article>
+
+            <article class="dashboard-card" id="services">
+                <h2>Campus Services</h2>
+                <p><strong>Student Health Center</strong></p>
+                <p>Visit the health center for appointments and support.</p>
+                <a href="#services">View campus services</a>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Northstar University - Smart Campus Dashboard</p>
+        <p>Sample information for a class project.</p>
+    </footer>
+</body>
+</html>
