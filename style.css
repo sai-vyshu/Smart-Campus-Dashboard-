@@ -165,3 +165,71 @@ body.dark-theme .theme-button {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
+/* Add a colored line to cards with an important announcement */
+.dashboard-card:has(.important-note) {
+    border-left: 5px solid #e29b2f;
+}
+
+/* Animate the cards when the page opens */
+.dashboard-card {
+    animation: card-appear 0.5s ease-out both;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-card:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.dashboard-card:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.dashboard-card:nth-child(4) {
+    animation-delay: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 14px #00000020;
+}
+
+.theme-button {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+@keyframes card-appear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Give the first card more space on a wide dashboard */
+.dashboard {
+    container-name: dashboard;
+    container-type: inline-size;
+}
+
+@container dashboard (min-width: 850px) {
+    .dashboard-card:first-child {
+        grid-column: span 2;
+    }
+}
+
+/* Respect the reduced-motion setting on a visitor's device */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
